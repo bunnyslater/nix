@@ -29,7 +29,7 @@ in {
         location = "bottom";
         floating = false;
         opacity = "translucent";
-        height = 28;
+        height = 38;
         widgets = [
           {
             name = "org.kde.plasma.kickoff";
@@ -235,7 +235,7 @@ home.file.".config/dolphinrc" = {
 
   [ViewPropertiesDialog]
   1536x960 screen: Height=320
-  1536x960 screen: Width=482                  
+  1536x960 screen: Width=482
   '';
 };
 }
