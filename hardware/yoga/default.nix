@@ -10,24 +10,24 @@ let
   timeZone = "Europe/London";
 
   layout = "gb";
-  layoutVariant = "uk";
+  layoutVariant = "mac";
 in
 {
   imports = [
     ./hardware-configuration.nix
     ./yoga-audio.nix
     ../../modules/baseline.nix
-    ../../modules/gnome.nix
+    ../../modules/plasma.nix
     ../../modules/flatpak.nix
   ];
 
   workstation = {
     baseline.enable = true;
-    gnome.enable = true;
+    plasma.enable = true;
   };
 
   # Hostname
-  networking.hostName = "hermine";
+  networking.hostName = "yoga";
 
   # Wireguard (TODO: make declaritive)
   # networking.wg-quick.interfaces.wg0.configFile = "/home/billie/.home.conf";
@@ -88,7 +88,7 @@ in
 
   # Sunshine
   services.sunshine = {
-    enable = true;
+    enable = false;
     autoStart = true;  # optional: starts Sunshine automatically on login
     capSysAdmin = true;
     openFirewall = true;

@@ -100,11 +100,11 @@
               ./home/gnome.nix
             ];
           };
-          hermine = mkWorkstation {
-            deviceModule = ./hardware/hermine/default.nix;
+          yoga = mkWorkstation {
+            deviceModule = ./hardware/yoga/default.nix;
             hmImports = [
               ./home/common.nix
-              ./home/gnome.nix
+              ./home/plasma.nix
               ./home/systemd.nix
               ./home/silent-audio/silent-audio.nix
             ];
