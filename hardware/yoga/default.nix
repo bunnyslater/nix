@@ -19,6 +19,7 @@ in
     ../../modules/baseline.nix
     ../../modules/plasma.nix
     ../../modules/flatpak.nix
+    ../../modules/misc-usr-fix.nix
   ];
 
   workstation = {
@@ -72,7 +73,7 @@ in
       systemd-boot = {
         enable = true;
         configurationLimit = 3;
-      }; 
+      };
       efi.canTouchEfiVariables = true;
     };
     kernelModules = [ "i2c-dev" ];
@@ -80,7 +81,7 @@ in
       options kvm_intel nested=1
       # Stubs out my RTX 4060 Mobile for use in virtual machines. You should absolutely remove this.
       options vfio-pci ids=10de:28e0,10de:22be
-      # The below fixes audio on Yoga Pro 9 Gen 3 devices. You should probably also remove this. 
+      # The below fixes audio on Yoga Pro 9 Gen 3 devices. You should probably also remove this.
       options snd_hda_intel power_save=0 probe_mask=1
       options snd_sof_intel_hda_common hda_model=alc287-yoga9-14irp8
     '';
@@ -93,6 +94,13 @@ in
     capSysAdmin = true;
     openFirewall = true;
   };
+
+  virtualisation.podman = {
+    enable = true;
+    dockerCompat = true;
+  };
+
+  environment.systemPackages = [ pkgs.distrobox ];
 
   # Enables the uinput kernel module and creates the uinput group
   hardware.uinput.enable = true;
