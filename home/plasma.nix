@@ -21,9 +21,9 @@ in {
       lookAndFeel = "org.kde.breezedark.desktop";
       colorScheme = "CatppuccinMochaLavender";
       iconTheme = "breeze-dark";
-      wallpaper = "/home/billie/Images/Wallpapers/jens-riesenberg-MdfCeYF-ASA-unsplash.jpg";
+      wallpaper = "/home/billie/Images/Wallpapers/blue_distortion_2.heic";
     };
-    kscreenlocker.appearance.wallpaper = "/home/billie/.config/bunny/misc/jamie-kettle-CziCVd8c9lU-unsplash copy 2.jpg";
+    kscreenlocker.appearance.wallpaper = "/home/billie/Images/Wallpapers/blue_distortion_2.heic";
     panels = [
       {
         location = "bottom";
