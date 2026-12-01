@@ -8,6 +8,8 @@
 let
   # Import apple-color-emoji.nix.
   appleColorEmoji = import ./apple-color-emoji.nix { inherit pkgs; };
+  # Import looking-glass-client.nix.
+  lookingGlassClient = import ./looking-glass-client.nix { inherit pkgs; };
   
   cfg = config.workstation.baseline;
 in
@@ -216,7 +218,7 @@ in
         gnome-tweaks
         i2c-tools
         virt-manager
-        looking-glass-client
+        lookingGlassClient
       ];
     };
 
